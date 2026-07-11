@@ -1,0 +1,68 @@
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    padding-top: 8px;
+    padding-bottom: 32px;
+    font-family: "Akaya Kanadaka";
+    
+}
+
+header {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header > div.brand {
+    display: flex;
+    gap: 8px;
+    font-size: 32px;
+    font-family: "DynaPuff";
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav > button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    background-color: red;
+}
+
+.headers {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.big-buttons {
+    padding: 16px 64px;
+    border-radius: 32px;
+    font-weight: 500;
+}
+
+
+
+@font-face {
+    font-family: 'Akaya Kanadaka';
+    src: url('./fonts/AkayaKanadaka-Regular.woff2') format('woff2'),
+        url('./fonts/AkayaKanadaka-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DynaPuff';
+    src: url('./fonts/DynaPuff-Regular.woff2') format('woff2'),
+        url('./fonts/DynaPuff-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,103 @@
+/* menu.css */
+
+div.menu {
+    display: grid;
+    grid-template-rows: 450px 1fr;
+    gap: 24px;
+    padding: 32px;
+}
+
+div#banner {
+    background-image: url("./images/fura.jpg");
+    background-position: center;
+    background-size: cover;
+    border-radius: 32px;
+}
+
+div.banner-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 32px;
+    font-size: 22px;
+    gap: 8px;
+
+}
+
+.banner-content > button {
+    background-color: white;
+    color: red;
+}
+
+.banner-content > #text {
+    width: 45ch;
+}
+
+.menu-section {
+    display: grid;
+    grid-template-columns: 1fr 85% 1fr;
+}
+
+.menu-container {
+    display: grid;
+    grid-column: 2 / 3;
+    grid-template-rows: auto auto 1fr;
+    gap: 18px;
+}
+
+input#search {
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid red;
+    width: 260px;
+}
+
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: rgb(242, 242, 242);
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.menu-item > img {
+   height: 200px;
+   border-radius: 4px;
+   object-fit: cover;
+   object-position: center;
+}
+
+.food-name {
+    font-size: 24px;
+    color: rgb(68, 3, 3);
+}
+
+.food-caption {
+    display: flex;
+    justify-content: space-between;
+    color: red;
+    align-items: center;
+    padding: 8px;
+    background-color: white;
+    border-radius: 32px;
+    font-size: 24px;
+}
+
+.add-button {
+    background-color: red;
+    padding: 16px;
+    border-radius: 32px;
+    color: white;
+    font-size: 18px;
+}
